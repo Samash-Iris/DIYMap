@@ -9,7 +9,7 @@
 | 关卡集名 | Akie |
 | 场景 | s_akie、s_akie2 |
 | 作者 | Ak |
-| 当前版本 | 0.2 |
+| 当前版本 | 0.2.1 |
 
 ## 依赖
 
@@ -22,18 +22,21 @@
 
 ## 发布包结构
 
-    OC2DIYLevel/levels/akie/
-      info_akie
-      s_akie
-      s_akie2
-      requires.txt
-      stub_levels.txt
-      akie_custom_runtime
+```
+OC2DIYLevel/levels/akie/
+  info_akie
+  s_akie
+  s_akie2
+  requires.txt
+  stub_levels.txt
+  akie_custom_runtime
+```
 
 `akie_custom_runtime` 是本关卡集自带的运行时程序集，包含平台整组旋转、食材抛接接取、上菜口盘子回收等自定义逻辑，必须随包分发，缺失会导致关卡无法正常运行。
 
 ## 版本记录
 
+- **0.2.1** — 上菜口新增阻挡判定：被食材箱平台挡住时停在半路，食材箱让开后继续滑到终点；随包运行时程序集同步更新
 - **0.2** — 更新关卡信息（关卡音乐换成 StarSteal、补充关卡截图），随包运行时程序集同步更新
 - **0.1.4** — 修复上菜口盘子回收到错误脏盘台的问题；食材箱与搅拌器恢复对玩家的阻挡
 - **0.1.3** — 首次公开版本
